@@ -1,0 +1,12 @@
+Metric,Value
+Original row count,40000
+Final row count,40000
+Original column count,25
+Final column count,30
+Duplicate records removed,0
+Invalid timestamps removed,0
+Total missing values before treatment,99929
+Total missing values after treatment,0
+Columns treated for outliers,None (diagnostic only; see console log)
+Encoding performed,One-hot on 9 low-cardinality columns (in-memory modelling copy only)
+Standardization performed,"StandardScaler on ['Source Port', 'Destination Port', 'Packet Length', 'Anomaly Scores'] -> cybersecurity_attacks_standardized.csv"

@@ -1,0 +1,16 @@
+# Raw and derived datasets (large; regenerate locally via the scripts below)
+cybersecurity_attacks.csv
+cybersecurity_attacks_cleaned.csv
+cybersecurity_attacks_standardized.csv
+
+# Misc large binary artifacts
+*.pbix.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
